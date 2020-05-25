@@ -13,3 +13,34 @@ npm init -y
 npm i jest eslint
 ```
 * jest is a testing framework, eslint is for cleaning up our code
+* editing package.json as follows so that the tests are run when code changes:
+```
+{
+  "name": "hard_code_challenge_kyle",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "dependencies": {
+    "eslint": "^7.1.0",
+    "jest": "^26.0.1"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "test": "jest - --watchAll"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/evantk91/cs-code-challenge-kyle.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/evantk91/cs-code-challenge-kyle/issues"
+  },
+  "homepage": "https://github.com/evantk91/cs-code-challenge-kyle#readme"
+}
+```
