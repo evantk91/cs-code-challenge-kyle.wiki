@@ -7,3 +7,9 @@ ABCDEFGH IJKLMNOP QRSTUVWX YZABCDEF
 
 ## Solution
 
+* Set up testing environment for testing small chunks of the code as we go
+```
+npm init -y
+npm i jest eslint
+```
+* jest is a testing framework, eslint is for cleaning up our code
